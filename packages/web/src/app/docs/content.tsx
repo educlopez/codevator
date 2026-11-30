@@ -107,7 +107,7 @@ function SetupTab() {
             </a>.
           </p>
           <p>
-            Works across Claude Code, Grok Build, Windsurf, Gemini CLI, and 30+ other agents.
+            Works across Claude Code, Grok&nbsp;Build, Windsurf, Gemini CLI, and 30+ other agents.
             Once installed, just ask:
           </p>
           <ul className="list-disc list-inside space-y-1 text-olive-600">

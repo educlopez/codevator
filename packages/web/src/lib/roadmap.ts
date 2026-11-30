@@ -12,7 +12,7 @@ export const FALLBACK_ITEMS: RoadmapItem[] = [
   {
     title: "Multi-agent mode",
     description:
-      "Set up codevator for 7 agents: Claude Code, Codex, Gemini CLI, Copilot, Grok Build, Windsurf, and OpenCode. Each agent gets its own hooks and session tracking.",
+      "Set up codevator for 7 agents: Claude Code, Codex, Gemini CLI, Copilot, Grok\u00A0Build, Windsurf, and OpenCode. Each agent gets its own hooks and session tracking.",
     status: "Done",
   },
   {
