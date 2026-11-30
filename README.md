@@ -39,7 +39,7 @@ Install the codevator skill so any AI agent can control your music directly:
 npx skills add educlopez/codevator
 ```
 
-Works across Claude Code, Cursor, Windsurf, Gemini CLI, and more. The agent gets the ability to switch sounds, adjust volume, and toggle playback — hands-free.
+Works across Claude Code, Grok Build, Windsurf, Gemini CLI, and more. The agent gets the ability to switch sounds, adjust volume, and toggle playback — hands-free.
 
 ## Sounds
 

@@ -205,7 +205,7 @@ That's it. Next time your coding agent starts working, you'll hear elevator musi
 ${SKILL_INSTALL_COMMAND}
 \`\`\`
 
-Works across Claude Code, Cursor, Windsurf, Gemini CLI, and more. The agent can switch sounds, adjust volume, and toggle playback.
+Works across Claude Code, Grok Build, Windsurf, Gemini CLI, and more. The agent can switch sounds, adjust volume, and toggle playback.
 
 ## Supported agents
 

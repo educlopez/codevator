@@ -189,7 +189,7 @@ export function getAiCatalog() {
         url: `${SITE_URL}/docs`,
         representativeQueries: [
           "how do I install codevator",
-          "setup codevator for Cursor or Claude Code",
+          "setup codevator for Grok Build or Claude Code",
           "what CLI commands does codevator support",
         ],
       },

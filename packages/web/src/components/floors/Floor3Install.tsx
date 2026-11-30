@@ -119,7 +119,7 @@ export function Floor3Install() {
           <StepCard
             number={1}
             title="Hook it up"
-            description="One command sets up the hooks. Works with Claude Code, Codex, Gemini CLI, Copilot, Cursor, Windsurf, and OpenCode — no config files, no setup wizards."
+            description="One command sets up the hooks. Works with Claude Code, Codex, Gemini CLI, Copilot, Grok Build, Windsurf, and OpenCode — no config files, no setup wizards."
             gradientFrom="#637c86"
             gradientTo="#778599"
             visible={visible}

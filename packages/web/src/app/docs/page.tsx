@@ -5,7 +5,7 @@ import { DocsContent } from "./content";
 export const metadata: Metadata = pageMetadata({
   title: "Docs — Codevator",
   description:
-    "Installation guide, CLI commands, configuration, and multi-agent setup for Codevator — background music for AI coding agents like Claude Code, Cursor, and more.",
+    "Installation guide, CLI commands, configuration, and multi-agent setup for Codevator — background music for AI coding agents like Claude Code, Grok Build (formerly Cursor), and more.",
   path: "/docs",
 });
 

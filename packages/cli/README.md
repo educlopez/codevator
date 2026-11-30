@@ -133,7 +133,7 @@ Codevator works with 7 AI coding agents:
 | **OpenAI Codex CLI** | `npx codevator setup --agent codex` |
 | **Gemini CLI** | `npx codevator setup --agent gemini` |
 | **Copilot CLI** | `npx codevator setup --agent copilot` |
-| **Cursor** | `npx codevator setup --agent cursor` |
+| **Grok Build** | `npx codevator setup --agent cursor` |
 | **Windsurf** | `npx codevator setup --agent windsurf` |
 | **OpenCode** | `npx codevator setup --agent opencode` |
 
@@ -147,7 +147,7 @@ Install the codevator skill so your AI agent can control music for you:
 npx skills add educlopez/codevator
 ```
 
-This installs the skill across all supported agents (Claude Code, Cursor, Windsurf, Gemini CLI, and 30+ more). Once installed, just ask your agent to "play some lo-fi" or "switch to nature sounds".
+This installs the skill across all supported agents (Claude Code, Grok Build, Windsurf, Gemini CLI, and 30+ more). Once installed, just ask your agent to "play some lo-fi" or "switch to nature sounds".
 
 ## Commands
 

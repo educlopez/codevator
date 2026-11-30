@@ -11,7 +11,7 @@ export const SUPPORTED_AGENTS = [
   { name: "codex", description: "Codex CLI" },
   { name: "gemini", description: "Gemini CLI" },
   { name: "copilot", description: "Copilot CLI" },
-  { name: "cursor", description: "Cursor" },
+  { name: "cursor", description: "Grok Build (formerly Cursor)" },
   { name: "windsurf", description: "Windsurf" },
   { name: "opencode", description: "OpenCode" },
 ] as const;

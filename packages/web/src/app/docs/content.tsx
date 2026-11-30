@@ -77,7 +77,7 @@ function SetupTab() {
               { name: "codex", desc: "Codex CLI", url: "https://github.com/openai/codex" },
               { name: "gemini", desc: "Gemini CLI", url: "https://github.com/google-gemini/gemini-cli" },
               { name: "copilot", desc: "Copilot CLI", url: "https://docs.github.com/en/copilot/github-copilot-in-the-cli" },
-              { name: "cursor", desc: "Cursor", url: "https://cursor.com" },
+              { name: "cursor", desc: "Grok Build", url: "https://cursor.com" },
               { name: "windsurf", desc: "Windsurf", url: "https://windsurf.com" },
               { name: "opencode", desc: "OpenCode", url: "https://github.com/opencode-ai/opencode" },
             ].map((agent) => (
@@ -107,7 +107,7 @@ function SetupTab() {
             </a>.
           </p>
           <p>
-            Works across Claude Code, Cursor, Windsurf, Gemini CLI, and 30+ other agents.
+            Works across Claude Code, Grok Build, Windsurf, Gemini CLI, and 30+ other agents.
             Once installed, just ask:
           </p>
           <ul className="list-disc list-inside space-y-1 text-olive-600">
