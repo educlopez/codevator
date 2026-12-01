@@ -14,12 +14,6 @@ interface SoundEntry {
   files?: number;
 }
 
-interface SoundManifest {
-  version: number;
-  baseUrl: string;
-  sounds: SoundEntry[];
-}
-
 function CopyButton({ text }: { text: string }) {
   const [copied, setCopied] = useState(false);
 
@@ -144,16 +138,8 @@ function SoundCard({
   );
 }
 
-export function SoundsContent() {
-  const [sounds, setSounds] = useState<SoundEntry[]>([]);
+export function SoundsContent({ sounds }: { sounds: SoundEntry[] }) {
   const [activeSound, setActiveSound] = useState<string | null>(null);
-
-  useEffect(() => {
-    fetch("/sounds.json")
-      .then((res) => res.json())
-      .then((data: SoundManifest) => setSounds(data.sounds))
-      .catch(() => {});
-  }, []);
 
   function handleToggle(name: string) {
     if (activeSound?.startsWith(name)) {
