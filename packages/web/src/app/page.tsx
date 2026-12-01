@@ -10,19 +10,15 @@ import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from "@/lib/site";
 
 const Floor2Modes = dynamic(
   () => import("@/components/floors/Floor2Modes").then((m) => m.Floor2Modes),
-  { ssr: false },
 );
 const Floor3Install = dynamic(
   () => import("@/components/floors/Floor3Install").then((m) => m.Floor3Install),
-  { ssr: false },
 );
 const Floor4Testimonials = dynamic(
   () => import("@/components/floors/Floor4Testimonials").then((m) => m.Floor4Testimonials),
-  { ssr: false },
 );
 const Floor5Rooftop = dynamic(
   () => import("@/components/floors/Floor5Rooftop").then((m) => m.Floor5Rooftop),
-  { ssr: false },
 );
 
 const softwareApplicationJsonLd = {

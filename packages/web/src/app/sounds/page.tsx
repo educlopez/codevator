@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import soundManifest from "../../../public/sounds.json";
 import { pageMetadata } from "@/lib/site";
 import { SoundsContent } from "./content";
 
@@ -10,5 +11,5 @@ export const metadata: Metadata = pageMetadata({
 });
 
 export default function SoundsPage() {
-  return <SoundsContent />;
+  return <SoundsContent sounds={soundManifest.sounds} />;
 }
