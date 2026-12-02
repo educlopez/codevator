@@ -53,6 +53,7 @@ function SoundCard({
   return (
     <div
       className="rounded-xl border border-olive-950/10 p-6 flex flex-col gap-4 transition-all duration-200"
+      id={`sound-${sound.name}`}
       style={{
         borderColor: isActive ? sound.color : undefined,
         boxShadow: isActive ? `0 0 0 1px ${sound.color}` : undefined,

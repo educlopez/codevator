@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import soundManifest from "../../../public/sounds.json";
-import { pageMetadata } from "@/lib/site";
+import { pageMetadata, SITE_URL } from "@/lib/site";
 import { SoundsContent } from "./content";
 
 export const metadata: Metadata = pageMetadata({
@@ -11,5 +11,29 @@ export const metadata: Metadata = pageMetadata({
 });
 
 export default function SoundsPage() {
-  return <SoundsContent sounds={soundManifest.sounds} />;
+  const { sounds } = soundManifest;
+  const catalog = {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name: "Codevator sounds",
+    url: `${SITE_URL}/sounds`,
+    numberOfItems: sounds.length,
+    itemListElement: sounds.map((sound, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name: sound.name,
+      url: `${SITE_URL}/sounds#sound-${encodeURIComponent(sound.name)}`,
+    })),
+  };
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(catalog).replace(/</g, "\\u003c"),
+        }}
+      />
+      <SoundsContent sounds={sounds} />
+    </>
+  );
 }
