@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { TerminalSimulation } from "../TerminalSimulation";
 import { noisePattern } from "@/lib/patterns";
 
@@ -19,17 +20,25 @@ export function Floor1Welcome() {
                 One command. Terminal or macOS menubar. The elevator is ready when you are.
               </p>
             </div>
-            <a
-              href="https://github.com/educlopez/codevator"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 text-sm font-medium text-olive-950 hover:text-olive-700 transition-colors mt-auto"
-            >
-              View on GitHub
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                <path d="M9 18l6-6-6-6" />
-              </svg>
-            </a>
+            <div className="mt-auto flex flex-wrap items-center gap-x-5 gap-y-3">
+              <Link
+                href="/docs"
+                className="inline-flex min-h-11 items-center rounded-full bg-olive-950 px-4 text-sm font-medium text-white hover:bg-olive-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-olive-950"
+              >
+                Codevator installation guide
+              </Link>
+              <a
+                href="https://github.com/educlopez/codevator"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex min-h-11 items-center gap-1.5 text-sm font-medium text-olive-950 hover:text-olive-700 transition-colors"
+              >
+                View on GitHub
+                <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                  <path d="M9 18l6-6-6-6" />
+                </svg>
+              </a>
+            </div>
           </div>
 
           {/* Terminal demo with wallpaper background */}
