@@ -1,5 +1,6 @@
 import Link from "next/link";
 import cliPkg from "../../../cli/package.json";
+import { useProjects } from "./ProjectsProvider";
 
 type FooterLink = {
   label: string;
@@ -46,40 +47,11 @@ const developColumn: FooterColumn = {
   ],
 };
 
-const byEduardoColumn: FooterColumn = {
-  title: "By the maker",
-  links: [
-    {
-      label: "smoothui.dev",
-      href: "https://smoothui.dev",
-      external: true,
-      description: "React components with smooth animations",
-    },
-    {
-      label: "sparkbites.dev",
-      href: "https://sparkbites.dev",
-      external: true,
-      description: "Daily design & dev inspiration",
-    },
-    {
-      label: "thegridcn.com",
-      href: "https://thegridcn.com",
-      external: true,
-      description: "shadcn/ui themes with Tron DNA",
-    },
-    {
-      label: "ui-craft",
-      href: "https://ui-craft.smoothui.dev",
-      external: true,
-      description: "Claude skill for crafting UI",
-    },
-    {
-      label: "@educalvolpz",
-      href: "https://x.com/educalvolpz",
-      external: true,
-      description: "Follow on X / Twitter",
-    },
-  ],
+const maker: FooterLink = {
+  label: "@educalvolpz",
+  href: "https://x.com/educalvolpz",
+  external: true,
+  description: "Follow on X / Twitter",
 };
 
 const DEFAULT_VERSION = cliPkg.version;
@@ -159,6 +131,17 @@ export function FooterStrip({
   showBrand = true,
 }: FooterStripProps) {
   const t = TONE[tone];
+  const byEduardoColumn: FooterColumn = {
+    title: "By the maker",
+    links: [
+      ...useProjects().map(({ name, url }) => ({
+        label: name,
+        href: url,
+        external: true,
+      })),
+      maker,
+    ],
+  };
   const linkCols = (
     <>
       <FooterColumnBlock column={navigateColumn} tone={t} />
