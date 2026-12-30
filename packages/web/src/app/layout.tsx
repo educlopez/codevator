@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 import { Instrument_Serif, Inter, IBM_Plex_Mono, Caveat } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
+import { ProjectsProvider } from "@/components/ProjectsProvider";
 import { WebMcpScript } from "@/components/WebMcpScript";
+import { getProjects } from "@/lib/projects";
 import { OG_IMAGE, SITE_DESCRIPTION, SITE_TITLE, SITE_URL } from "@/lib/site";
 import "./globals.css";
 
@@ -62,11 +64,13 @@ export const metadata: Metadata = {
   },
 };
 
-export default function RootLayout({
+export default async function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const projects = await getProjects();
+
   return (
     <html lang="en" className={`${instrumentSerif.variable} ${inter.variable} ${ibmPlexMono.variable} ${caveat.variable}`}>
       <head>
@@ -95,7 +99,7 @@ export default function RootLayout({
             }),
           }}
         />
-        {children}
+        <ProjectsProvider projects={projects}>{children}</ProjectsProvider>
         <Analytics />
         <script defer src="https://cloud.umami.is/script.js" data-website-id="fa4a31fe-398a-4936-925f-c6e507c74793" />
       </body>
